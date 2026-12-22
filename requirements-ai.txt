@@ -1,0 +1,4 @@
+# Install torch CPU first for smaller downloads: see README.
+-r requirements.txt
+torch>=2.4,<3
+sentence-transformers>=3,<6

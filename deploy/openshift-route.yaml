@@ -1,0 +1,14 @@
+# Optional OpenShift-only Route. Deploy deliberately; the API has no auth.
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: support-intelligence-lab
+spec:
+  to:
+    kind: Service
+    name: support-intelligence-lab
+  port:
+    targetPort: http
+  tls:
+    termination: edge
+    insecureEdgeTerminationPolicy: Redirect

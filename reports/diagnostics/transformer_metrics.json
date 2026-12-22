@@ -1,0 +1,192 @@
+{
+  "architecture": "2-layer transformer encoder, 4 attention heads",
+  "train_rows": 108,
+  "heldout_rows": 36,
+  "train_loss_first": 1.773524906900194,
+  "train_loss_last": 0.0019879104026282826,
+  "heldout_accuracy": 0.6111111111111112,
+  "heldout_macro_f1": 0.518925518925519,
+  "heldout_template_policy": "One distinct issue phrase per label never appears in training. Vocab fit on training only.",
+  "predictions": [
+    {
+      "text": "missing automation variable observed today",
+      "actual": "automation_failure",
+      "predicted": "network_dns"
+    },
+    {
+      "text": "missing automation variable reported by customer",
+      "actual": "automation_failure",
+      "predicted": "automation_failure"
+    },
+    {
+      "text": "missing automation variable during monitoring",
+      "actual": "automation_failure",
+      "predicted": "automation_failure"
+    },
+    {
+      "text": "missing automation variable after update",
+      "actual": "automation_failure",
+      "predicted": "automation_failure"
+    },
+    {
+      "text": "missing automation variable while validating",
+      "actual": "automation_failure",
+      "predicted": "automation_failure"
+    },
+    {
+      "text": "missing automation variable in lab environment",
+      "actual": "automation_failure",
+      "predicted": "automation_failure"
+    },
+    {
+      "text": "no space left observed today",
+      "actual": "disk_pressure",
+      "predicted": "network_dns"
+    },
+    {
+      "text": "no space left reported by customer",
+      "actual": "disk_pressure",
+      "predicted": "automation_failure"
+    },
+    {
+      "text": "no space left during monitoring",
+      "actual": "disk_pressure",
+      "predicted": "automation_failure"
+    },
+    {
+      "text": "no space left after update",
+      "actual": "disk_pressure",
+      "predicted": "automation_failure"
+    },
+    {
+      "text": "no space left while validating",
+      "actual": "disk_pressure",
+      "predicted": "automation_failure"
+    },
+    {
+      "text": "no space left in lab environment",
+      "actual": "disk_pressure",
+      "predicted": "automation_failure"
+    },
+    {
+      "text": "successful health probe observed today",
+      "actual": "healthy",
+      "predicted": "network_dns"
+    },
+    {
+      "text": "successful health probe reported by customer",
+      "actual": "healthy",
+      "predicted": "automation_failure"
+    },
+    {
+      "text": "successful health probe during monitoring",
+      "actual": "healthy",
+      "predicted": "automation_failure"
+    },
+    {
+      "text": "successful health probe after update",
+      "actual": "healthy",
+      "predicted": "automation_failure"
+    },
+    {
+      "text": "successful health probe while validating",
+      "actual": "healthy",
+      "predicted": "automation_failure"
+    },
+    {
+      "text": "successful health probe in lab environment",
+      "actual": "healthy",
+      "predicted": "automation_failure"
+    },
+    {
+      "text": "image tag not found observed today",
+      "actual": "image_pull",
+      "predicted": "image_pull"
+    },
+    {
+      "text": "image tag not found reported by customer",
+      "actual": "image_pull",
+      "predicted": "image_pull"
+    },
+    {
+      "text": "image tag not found during monitoring",
+      "actual": "image_pull",
+      "predicted": "image_pull"
+    },
+    {
+      "text": "image tag not found after update",
+      "actual": "image_pull",
+      "predicted": "image_pull"
+    },
+    {
+      "text": "image tag not found while validating",
+      "actual": "image_pull",
+      "predicted": "image_pull"
+    },
+    {
+      "text": "image tag not found in lab environment",
+      "actual": "image_pull",
+      "predicted": "image_pull"
+    },
+    {
+      "text": "evicted under memory pressure observed today",
+      "actual": "memory_pressure",
+      "predicted": "memory_pressure"
+    },
+    {
+      "text": "evicted under memory pressure reported by customer",
+      "actual": "memory_pressure",
+      "predicted": "memory_pressure"
+    },
+    {
+      "text": "evicted under memory pressure during monitoring",
+      "actual": "memory_pressure",
+      "predicted": "memory_pressure"
+    },
+    {
+      "text": "evicted under memory pressure after update",
+      "actual": "memory_pressure",
+      "predicted": "memory_pressure"
+    },
+    {
+      "text": "evicted under memory pressure while validating",
+      "actual": "memory_pressure",
+      "predicted": "memory_pressure"
+    },
+    {
+      "text": "evicted under memory pressure in lab environment",
+      "actual": "memory_pressure",
+      "predicted": "memory_pressure"
+    },
+    {
+      "text": "cluster DNS unavailable observed today",
+      "actual": "network_dns",
+      "predicted": "network_dns"
+    },
+    {
+      "text": "cluster DNS unavailable reported by customer",
+      "actual": "network_dns",
+      "predicted": "network_dns"
+    },
+    {
+      "text": "cluster DNS unavailable during monitoring",
+      "actual": "network_dns",
+      "predicted": "network_dns"
+    },
+    {
+      "text": "cluster DNS unavailable after update",
+      "actual": "network_dns",
+      "predicted": "memory_pressure"
+    },
+    {
+      "text": "cluster DNS unavailable while validating",
+      "actual": "network_dns",
+      "predicted": "network_dns"
+    },
+    {
+      "text": "cluster DNS unavailable in lab environment",
+      "actual": "network_dns",
+      "predicted": "network_dns"
+    }
+  ]
+}

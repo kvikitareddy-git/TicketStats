@@ -1,0 +1,130 @@
+{
+  "backend": "hybrid",
+  "questions": 15,
+  "answerable": 12,
+  "top1_accuracy": 1.0,
+  "recall_at_3": 1.0,
+  "mrr": 1.0,
+  "out_of_domain_abstention_rate": 1.0,
+  "cases": [
+    {
+      "question": "Filesystem cannot write because no space is left. What should I inspect first?",
+      "expected": "KB-001",
+      "retrieved": [
+        "KB-001"
+      ],
+      "top_score": 0.3839
+    },
+    {
+      "question": "The pod is OOMKilled and keeps restarting. Which checks should I run?",
+      "expected": "KB-002",
+      "retrieved": [
+        "KB-002",
+        "KB-001",
+        "KB-006"
+      ],
+      "top_score": 0.2451
+    },
+    {
+      "question": "A service name does not resolve and DNS lookup is timing out.",
+      "expected": "KB-003",
+      "retrieved": [
+        "KB-003"
+      ],
+      "top_score": 0.4342
+    },
+    {
+      "question": "Container reports ImagePullBackOff and registry denied access.",
+      "expected": "KB-004",
+      "retrieved": [
+        "KB-004"
+      ],
+      "top_score": 0.4008
+    },
+    {
+      "question": "Ansible playbook says inventory host is unreachable. What can I check?",
+      "expected": "KB-005",
+      "retrieved": [
+        "KB-005"
+      ],
+      "top_score": 0.4677
+    },
+    {
+      "question": "Kubernetes workload is Pending because of insufficient CPU on nodes.",
+      "expected": "KB-006",
+      "retrieved": [
+        "KB-006",
+        "KB-009"
+      ],
+      "top_score": 0.3889
+    },
+    {
+      "question": "How do I see recent systemd service logs and status?",
+      "expected": "KB-007",
+      "retrieved": [
+        "KB-007",
+        "KB-003"
+      ],
+      "top_score": 0.4339
+    },
+    {
+      "question": "What evidence should be included when escalating a support case?",
+      "expected": "KB-008",
+      "retrieved": [
+        "KB-008"
+      ],
+      "top_score": 0.4102
+    },
+    {
+      "question": "Elevated CPU utilization and request latency need investigation.",
+      "expected": "KB-009",
+      "retrieved": [
+        "KB-009"
+      ],
+      "top_score": 0.4907
+    },
+    {
+      "question": "Readiness probe keeps failing: how do I troubleshoot configuration?",
+      "expected": "KB-010",
+      "retrieved": [
+        "KB-010"
+      ],
+      "top_score": 0.4303
+    },
+    {
+      "question": "How do I troubleshoot inode exhaustion on a Linux mount?",
+      "expected": "KB-001",
+      "retrieved": [
+        "KB-001"
+      ],
+      "top_score": 0.3123
+    },
+    {
+      "question": "Can I share a registry pull secret in support logs?",
+      "expected": "KB-004",
+      "retrieved": [
+        "KB-004",
+        "KB-008"
+      ],
+      "top_score": 0.4691
+    },
+    {
+      "question": "What is the best recipe for chocolate cake?",
+      "expected": null,
+      "retrieved": [],
+      "top_score": null
+    },
+    {
+      "question": "Who won the tennis championship?",
+      "expected": null,
+      "retrieved": [],
+      "top_score": null
+    },
+    {
+      "question": "Explain the orbital mechanics of a planet.",
+      "expected": null,
+      "retrieved": [],
+      "top_score": null
+    }
+  ]
+}

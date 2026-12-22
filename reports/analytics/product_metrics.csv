@@ -1,0 +1,5 @@
+product,tickets,mean_resolution_hours,sla_breach_pct
+RHEL,1446,51.45,64.94
+OpenShift,1036,50.69,64.96
+Kubernetes,587,50.13,69.51
+Ansible,433,51.92,66.97

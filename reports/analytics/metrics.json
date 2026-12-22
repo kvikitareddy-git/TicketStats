@@ -1,0 +1,21 @@
+{
+  "raw_rows": 3625,
+  "clean_rows": 3502,
+  "removed_rows": 123,
+  "sla_breach_pct": 65.96230725299829,
+  "median_resolution_hours": 51.15,
+  "top_category": "healthy",
+  "ab_test": {
+    "control_n": 1764,
+    "assisted_n": 1738,
+    "control_mean_hours": 53.33319160997733,
+    "assisted_mean_hours": 48.756248561565016,
+    "difference_hours": -4.576943048412311,
+    "welch_p_value": 1.4365799717991745e-18,
+    "ci95_hours": [
+      -5.591617096624447,
+      -3.562269000200174
+    ],
+    "relative_change_pct": -8.581791020277281
+  }
+}

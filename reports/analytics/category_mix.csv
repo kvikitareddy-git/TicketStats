@@ -1,0 +1,7 @@
+category,tickets,share_pct
+healthy,822,23.47
+memory_pressure,625,17.85
+disk_pressure,624,17.82
+network_dns,587,16.76
+automation_failure,433,12.36
+image_pull,411,11.74

@@ -1,0 +1,79 @@
+{
+  "train_rows": 2700,
+  "test_rows": 900,
+  "training_cv_macro_f1": {
+    "dummy": 0.06346819303260873,
+    "logistic_regression": 0.9705194819499965,
+    "random_forest": 0.9621846833271467
+  },
+  "selected_model": "logistic_regression",
+  "test_accuracy": 0.9822222222222222,
+  "test_macro_f1": 0.9846084552669612,
+  "per_class": {
+    "automation_failure": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 112.0
+    },
+    "disk_pressure": {
+      "precision": 0.974025974025974,
+      "recall": 0.9433962264150944,
+      "f1-score": 0.9584664536741214,
+      "support": 159.0
+    },
+    "healthy": {
+      "precision": 0.9671361502347418,
+      "recall": 0.9716981132075472,
+      "f1-score": 0.9694117647058823,
+      "support": 212.0
+    },
+    "image_pull": {
+      "precision": 0.9907407407407407,
+      "recall": 1.0,
+      "f1-score": 0.9953488372093023,
+      "support": 107.0
+    },
+    "memory_pressure": {
+      "precision": 0.9753086419753086,
+      "recall": 0.9937106918238994,
+      "f1-score": 0.9844236760124611,
+      "support": 159.0
+    },
+    "network_dns": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 151.0
+    },
+    "accuracy": 0.9822222222222222,
+    "macro avg": {
+      "precision": 0.9845352511627942,
+      "recall": 0.9848008385744235,
+      "f1-score": 0.9846084552669612,
+      "support": 900.0
+    },
+    "weighted avg": {
+      "precision": 0.9822070300591428,
+      "recall": 0.9822222222222222,
+      "f1-score": 0.9821523892435656,
+      "support": 900.0
+    }
+  },
+  "clustering": {
+    "heldout_silhouette": 0.29488749017716487,
+    "adjusted_rand_index_against_synthetic_labels": 0.9179856706969015,
+    "cluster_sizes": {
+      "0": 151,
+      "1": 167,
+      "2": 201,
+      "3": 111,
+      "4": 162,
+      "5": 108
+    }
+  },
+  "anomaly_detection": {
+    "roc_auc": 0.9692779179464677,
+    "average_precision": 0.9898302215206993
+  }
+}

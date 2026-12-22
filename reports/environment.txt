@@ -1,0 +1,12 @@
+Python: 3.12.16
+NumPy: 2.3.5
+pandas: 2.2.3
+SciPy: 1.17.0
+scikit-learn: 1.8.0
+Matplotlib: 3.10.8
+joblib: 1.5.3
+FastAPI: 0.141.1
+HTTPX: 0.28.1
+PyTorch: 2.16.0+cpu
+sentence-transformers: 5.7.0
+transformers: 4.57.6

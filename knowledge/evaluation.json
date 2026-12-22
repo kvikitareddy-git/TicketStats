@@ -1,0 +1,17 @@
+[
+ {"question":"Filesystem cannot write because no space is left. What should I inspect first?","expected":"KB-001"},
+ {"question":"The pod is OOMKilled and keeps restarting. Which checks should I run?","expected":"KB-002"},
+ {"question":"A service name does not resolve and DNS lookup is timing out.","expected":"KB-003"},
+ {"question":"Container reports ImagePullBackOff and registry denied access.","expected":"KB-004"},
+ {"question":"Ansible playbook says inventory host is unreachable. What can I check?","expected":"KB-005"},
+ {"question":"Kubernetes workload is Pending because of insufficient CPU on nodes.","expected":"KB-006"},
+ {"question":"How do I see recent systemd service logs and status?","expected":"KB-007"},
+ {"question":"What evidence should be included when escalating a support case?","expected":"KB-008"},
+ {"question":"Elevated CPU utilization and request latency need investigation.","expected":"KB-009"},
+ {"question":"Readiness probe keeps failing: how do I troubleshoot configuration?","expected":"KB-010"},
+ {"question":"How do I troubleshoot inode exhaustion on a Linux mount?","expected":"KB-001"},
+ {"question":"Can I share a registry pull secret in support logs?","expected":"KB-004"},
+ {"question":"What is the best recipe for chocolate cake?","expected":null},
+ {"question":"Who won the tennis championship?","expected":null},
+ {"question":"Explain the orbital mechanics of a planet.","expected":null}
+]

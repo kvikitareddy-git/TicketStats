@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "mode": "extractive",
+  "answer": "[KB-002] OpenShift pod memory pressure: Symptoms: OOMKilled, container restarts, pod memory limit exceeded, eviction under memory pressure. Use oc describe pod <pod> to inspect events and termination reason, and oc top pod <pod> where metrics are available. Compare memory usage with requests and limits; distinguish application leaks from node pressure. Obtain owner approval before changing resource limits or restarting workloads.",
+  "sources": [
+    {
+      "id": "KB-002",
+      "title": "OpenShift pod memory pressure",
+      "score": 0.3562
+    },
+    {
+      "id": "KB-001",
+      "title": "Linux disk pressure",
+      "score": 0.196
+    }
+  ],
+  "warning": "Synthetic example knowledge; verify product documentation and case context."
+}

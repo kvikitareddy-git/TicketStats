@@ -1,0 +1,12 @@
+{
+  "candidate_cause": "memory_pressure",
+  "model_probability": 0.9999974299329472,
+  "triage_status": "suggested_review",
+  "anomaly_score": 0.07069636391388512,
+  "read_only_checks": [
+    "oc describe pod <pod>",
+    "oc top pod <pod>",
+    "Inspect OOM events and resource limits"
+  ],
+  "warning": "Advisory only; verify evidence before changing a production system."
+}

@@ -1,0 +1,9 @@
+workflow_group,priority,sample_n,mean_hours
+assisted,P1,117,24.81
+assisted,P2,383,37.32
+assisted,P3,848,50.56
+assisted,P4,390,63.25
+control,P1,140,31.21
+control,P2,404,42.44
+control,P3,852,55.34
+control,P4,368,69.05

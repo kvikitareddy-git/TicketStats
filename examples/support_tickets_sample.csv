@@ -1,0 +1,31 @@
+ticket_id,opened_at,product,category,priority,group,resolution_hours,sla_hours,ticket_text
+T-00000,2026-03-03,RHEL,healthy,P3,assisted,39.67,48,routine status check; after update
+T-00001,2026-01-26,Kubernetes,network_dns,P2,assisted,39.33,24,cluster DNS unavailable; during peak load
+T-00002,2026-01-24,RHEL,healthy,P3,control,56.07,48,routine status check; in test environment
+T-00003,2026-01-12,,automation_failure,P2,control,44.25,24,playbook task failed; after update
+T-00004,2026-01-01,RHEL,disk_pressure,P3,control,60.12,48,filesystem write failed; in test environment
+T-00005,2026-02-15,RHEL,healthy,P3,control,51.95,48,scheduled validation; in test environment
+T-00006,2026-03-30,Ansible,automation_failure,P3,control,62.68,48,playbook task failed; during peak load
+T-00007,2026-01-20,RHEL,healthy,P2,control,51.66,24,normal service response; during peak load
+T-00008,2026-02-09,RHEL,disk_pressure,P2,assisted,33.5,24,volume nearly full; during peak load
+T-00009,2026-03-26,Kubernetes,network_dns,P4,control,65.16,72,intermittent connection failures; during routine monitoring
+T-00010,2026-03-11,Kubernetes,network_dns,P2,assisted,34.83,24,intermittent connection failures; during peak load
+T-00011,2026-01-01,RHEL,healthy,P3,assisted,52.68,48,normal service response; in test environment
+T-00012,2026-02-15,Ansible,automation_failure,P3,assisted,43.76,48,unreachable inventory host; during peak load
+T-00013,2026-01-13,RHEL,healthy,P2,control,24.72,24,routine status check; reported by operator
+T-00014,2026-01-23,Kubernetes,network_dns,P3,assisted,53.92,48,intermittent connection failures; after update
+T-00015,2026-01-23,OpenShift,memory_pressure,P3,assisted,53.51,48,container out of memory; after update
+T-00016,2026-02-25,OpenShift,image_pull,P1,assisted,40.61,8,cannot fetch image; reported by operator
+T-00017,2026-01-18,RHEL,disk_pressure,P4,assisted,71.89,72,disk full on mount; reported by operator
+T-00018,2026-01-23,RHEL,healthy,P2,assisted,49.48,24,routine status check; during peak load
+T-00019,2026-01-21,OpenShift,image_pull,P3,control,86.1,48,cannot fetch image; during peak load
+T-00020,2026-02-02,Ansible,automation_failure,P3,assisted,43.46,48,missing automation variable; during routine monitoring
+T-00021,2026-03-01,Kubernetes,network_dns,P3,control,51.69,48,cluster DNS unavailable; after update
+T-00022,2026-02-05,RHEL,healthy,P4,assisted,39.78,72,routine status check; after update
+T-00023,2026-01-30,RHEL,healthy,P1,assisted,35.02,8,scheduled validation; in test environment
+T-00024,2026-02-16,RHEL,healthy,P4,control,64.1,72,scheduled validation; during peak load
+T-00025,2026-02-25,OpenShift,memory_pressure,P3,assisted,51.46,48,pod OOMKilled; reported by operator
+T-00026,2026-01-02,Kubernetes,network_dns,P4,control,52.89,72,intermittent connection failures; reported by operator
+T-00027,2026-03-22,RHEL,disk_pressure,P4,control,57.09,72,filesystem write failed; in test environment
+T-00028,2026-03-24,RHEL,disk_pressure,P4,control,74.34,72,no space left; reported by operator
+T-00029,2026-02-24,Ansible,automation_failure,P3,assisted,37.19,48,missing automation variable; in test environment

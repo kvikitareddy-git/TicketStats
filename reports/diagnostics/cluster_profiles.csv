@@ -1,0 +1,7 @@
+cause,0,1,2,3,4,5
+automation_failure,0,0,1,111,0,0
+disk_pressure,0,151,5,0,3,0
+healthy,0,16,194,0,1,1
+image_pull,0,0,0,0,0,107
+memory_pressure,0,0,1,0,158,0
+network_dns,151,0,0,0,0,0
