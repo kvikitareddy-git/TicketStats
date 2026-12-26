@@ -1,8 +1,16 @@
 # Support Intelligence Lab
 
-**Applied AI, data science and engineering for enterprise support.** Three connected, reproducible projects model a customer-support workflow: measure service performance, diagnose likely incident causes, and retrieve grounded troubleshooting knowledge.
+**Which support tickets miss their deadlines, and what should an analyst check next?**
 
-This independent portfolio was designed around Red Hat's *Apprentice – Associate Data Scientist (AI & Data)* vacancy, requisition **R-061138** (Pune). It is not affiliated with Red Hat, and all tickets and operational metrics are synthetic. It does not use employer, customer or confidential data.
+I built a dashboard to track delays, trained a model to classify incidents and tested a search assistant that points to troubleshooting notes. The three projects share a simulated support workflow.
+
+[Explore the results](RESULTS.md) · [Read the findings](reports/analytics/findings.md) · [Run the projects](#quick-start)
+
+![Support analytics dashboard showing service performance for simulated tickets](reports/analytics/dashboard.png)
+
+Of **3,625 synthetic tickets**, the cleaning step removed **123** incomplete, invalid or duplicate records. The remaining **3,502** had a median resolution time of **51.15 hours**. Under the example service targets, **65.96%** missed their deadline.
+
+**Next step.** Compare delays by product and ticket category to choose where to investigate first. The simulation includes a built-in difference between workflows, so a real staffing decision would need a separate trial.
 
 ## Projects
 
@@ -51,8 +59,6 @@ All core projects run without a cloud API key or external dataset. Generated dat
 ## Preview results
 
 ### 1 — Support operations
-
-![Support analytics dashboard](reports/analytics/dashboard.png)
 
 The analytics workflow produces SQL product and category breakdowns, moving averages, cleaned record counts, and a Welch two-sample t-test with confidence interval. See [findings](reports/analytics/findings.md).
 
