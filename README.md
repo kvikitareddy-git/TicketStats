@@ -1,4 +1,4 @@
-# Support Intelligence Lab
+# TicketStats · Support analytics and incident diagnosis
 
 **Which support tickets miss their deadlines, and what should an analyst check next?**
 

@@ -21,7 +21,7 @@ Source: official Red Hat job posting R-061138, retrieved December 21, 2026: [Wor
 
 ## Resume wording (only after you personally understand and can demonstrate the work)
 
-**Support Intelligence Lab — AI/ML, Data Analytics & Technical Support**
+**TicketStats — AI/ML, Data Analytics & Technical Support**
 
 - Built a reproducible Python/SQL analytics workflow for synthetic technical-support cases, with EDA, SLA metrics, and Welch t-test-based evaluation of an illustrative AI-assisted workflow.
 - Prototyped telemetry-based incident classification and anomaly detection using scikit-learn, with training-only model selection and held-out evaluation.

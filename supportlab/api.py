@@ -7,7 +7,7 @@ from .data import ROOT
 from .diagnostics import diagnose
 from .rag import Retriever, answer
 
-app=FastAPI(title="Support Intelligence Lab",version="1.0.0",
+app=FastAPI(title="TicketStats",version="1.0.0",
             description="Advisory, synthetic-data demonstration. No production Red Hat data or automatic remediation.")
 
 class Telemetry(BaseModel):
@@ -32,7 +32,7 @@ def retriever():
 
 @app.get("/")
 def home():
-    return {"name":"Support Intelligence Lab","docs":"/docs","health":"/health",
+    return {"name":"TicketStats","docs":"/docs","health":"/health",
             "projects":["ticket analytics","incident diagnostics","knowledge retrieval"],"data":"synthetic"}
 
 @app.get("/health")
