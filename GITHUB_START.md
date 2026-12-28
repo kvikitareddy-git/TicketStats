@@ -1,6 +1,6 @@
 # Publish to your GitHub
 
-Repository suggestion: `support-intelligence-portfolio`.
+Repository suggestion: `TicketStats`.
 
 Choose whether it is public (recruiters can view without login) or private (you control access). Review the files and confirm that you are comfortable publishing them. This archive contains synthetic data only. A license is intentionally not chosen on your behalf.
 
@@ -13,7 +13,7 @@ gh auth login
 git init
 git add .
 git commit -m "Add AI support intelligence portfolio"
-gh repo create support-intelligence-portfolio --public --source=. --remote=origin --push
+gh repo create TicketStats --public --source=. --remote=origin --push
 ```
 
 Use `--private` instead of `--public` if desired. This creates a NEW repository; if that name exists, choose another or use a known existing repository carefully. Install the official GitHub CLI if it is not available. Do not share passwords or personal access tokens in chat. Follow GitHub's browser authentication flow.
